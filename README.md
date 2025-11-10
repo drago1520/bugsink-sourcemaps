@@ -5,6 +5,12 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 First, run the development server:
 
 ```bash
+cp .env.example .env
+```
+
+Modify `.env` with correct values
+
+```bash
 npm run dev
 # or
 yarn dev
@@ -34,10 +40,3 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-
-constitution prompt
-
-```log
-Follow instructions in [speckit.constitution.prompt.md](file:///c%3A/projects/emart/vecher-nextjs/.github/prompts/speckit.constitution.prompt.md).
-For querying the database use drizzleORM. For linting we use eslint. For auth we use better-auth. Use bun instead of node.js tooling always. Always find shadcn components first before implementing custom components. Every line of code is a liability. Try to reduce the lines of code. Don't make arbitrarary functions if you don't save a lot of lines. Implement minimal error handling at first. Constitution supersedes all other practices; Amendments require documentation, approval, migration plan. Complexity must be justified. Absolutely no testing (no unit tests, no integration tests, no e2e tests).
-```
